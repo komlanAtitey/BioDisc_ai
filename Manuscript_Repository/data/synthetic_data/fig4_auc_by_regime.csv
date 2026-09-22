@@ -1,0 +1,25 @@
+method,regime,auc_mean,ci_lo,ci_hi
+BioDisc,module_network,0.9222999999999999,0.86285,0.9628749999999999
+moderated-t,module_network,0.80625,0.679725,0.88455
+Welch t,module_network,0.79955,0.671675,0.8786499999999999
+fold-change,module_network,0.8651,0.7538,0.933775
+network degree,module_network,0.9696,0.9374750000000001,0.9961
+L1-logistic,module_network,0.5890500000000001,0.5389,0.653925
+random forest,module_network,0.6946999999999999,0.584075,0.834675
+random,module_network,0.5096499999999999,0.3901,0.5954999999999999
+BioDisc,uninformative_network,0.7944500000000001,0.68065,0.86605
+moderated-t,uninformative_network,0.80625,0.679725,0.88455
+Welch t,uninformative_network,0.79955,0.671675,0.8786499999999999
+fold-change,uninformative_network,0.8651,0.7538,0.933775
+network degree,uninformative_network,0.49510000000000004,0.40665,0.58515
+L1-logistic,uninformative_network,0.5880000000000001,0.526825,0.6544
+random forest,uninformative_network,0.6946999999999999,0.584075,0.834675
+random,uninformative_network,0.5096499999999999,0.3901,0.5954999999999999
+BioDisc,mixed,0.89275,0.819325,0.945525
+moderated-t,mixed,0.80625,0.679725,0.88455
+Welch t,mixed,0.79955,0.671675,0.8786499999999999
+fold-change,mixed,0.8651,0.7538,0.933775
+network degree,mixed,0.87775,0.822325,0.933875
+L1-logistic,mixed,0.5891500000000001,0.5389,0.6544
+random forest,mixed,0.6946999999999999,0.584075,0.834675
+random,mixed,0.5096499999999999,0.3901,0.5954999999999999

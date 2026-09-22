@@ -1,0 +1,21 @@
+disease,output_type,count
+Alzheimer's disease,mechanisms,10
+Alzheimer's disease,biomarkers,15
+Alzheimer's disease,candidates,30
+Alzheimer's disease,hypotheses,20
+Parkinson's disease,mechanisms,10
+Parkinson's disease,biomarkers,15
+Parkinson's disease,candidates,30
+Parkinson's disease,hypotheses,20
+Amyotrophic lateral sclerosis,mechanisms,10
+Amyotrophic lateral sclerosis,biomarkers,15
+Amyotrophic lateral sclerosis,candidates,30
+Amyotrophic lateral sclerosis,hypotheses,20
+Multiple sclerosis,mechanisms,10
+Multiple sclerosis,biomarkers,15
+Multiple sclerosis,candidates,30
+Multiple sclerosis,hypotheses,20
+Huntington's disease,mechanisms,10
+Huntington's disease,biomarkers,15
+Huntington's disease,candidates,30
+Huntington's disease,hypotheses,20
