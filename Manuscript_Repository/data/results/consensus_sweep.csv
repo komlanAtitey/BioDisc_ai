@@ -1,0 +1,12 @@
+sweep,setting,metric,value
+contest_pairs,500,mean_roc_auc,0.976
+contest_pairs,500,stability_top10_jaccard,0.497
+contest_pairs,1000,mean_roc_auc,0.978
+contest_pairs,1000,stability_top10_jaccard,0.4595
+contest_pairs,2000,mean_roc_auc,0.9765
+contest_pairs,2000,stability_top10_jaccard,0.4991
+contest_pairs,4000,mean_roc_auc,0.9754
+contest_pairs,4000,stability_top10_jaccard,0.5717
+weight_scheme,equal,mean_roc_auc,0.975
+weight_scheme,reliability,mean_roc_auc,0.9752
+weight_scheme,downweight_weak,mean_roc_auc,0.9755
