@@ -1,0 +1,5 @@
+coefficient,perturbation,value,spearman,top50_jaccard,recovery_auc
+degree (0.5),plus30,0.65,0.9959,0.8868,0.8793
+degree (0.5),minus30,0.35,0.9948,0.9231,0.8787
+stability (0.6),plus30,0.78,0.9946,0.8868,0.8745
+stability (0.6),minus30,0.42,0.9928,0.8519,0.8839
