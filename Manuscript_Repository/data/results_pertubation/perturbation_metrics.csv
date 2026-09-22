@@ -1,0 +1,6 @@
+perturbation,status,n_cells,n_pseudoreps,rep_source,baseline_expression,underpowered,is_TF,gene_class,perturbed_rank,perturbed_mrr,perturbed_direction,direction_correct,perturbed_lfc,n_targets_in_data,target_recovery_auc,byod_tier,byod_n_biomarkers,byod_top_genes,byod_error
+AAAS,ok,848,43,random,0.4595164,False,False,gene_version14,1,1.0,down,True,-1.854867235823357,0,nan,,,,
+AAMP,ok,396,8,random,1.1194677,False,False,gene_version9,11,0.09090909090909091,down,True,-1.459851620186496,0,nan,,,,
+AARS2,ok,724,35,random,0.21147285,False,False,gene_version5,1,1.0,down,True,-1.807922047517105,0,nan,,,,
+AARS,ok,160,6,random,0.6444126,False,False,gene_version15,9,0.1111111111111111,down,True,-2.5845337628102145,0,nan,,,,
+AASDHPPT,ok,196,6,random,1.2028449,False,False,gene_version11,4,0.25,down,True,-1.545040645504233,0,nan,,,,
