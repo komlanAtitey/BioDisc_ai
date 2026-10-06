@@ -172,12 +172,8 @@ By integrating literature, biological knowledge, computational inference, and ex
 
 - 🌐 Website: *https://biodisc-ai.onrender.com/*
 - 📄 Manuscript: *BioDisc: an uncertainty-aware platform for knowledge-, hypothesis- and data-driven biomedical discovery*
-- 📧 Contact:
-**Komlan Atitey**
-Senior Research Associate
-Case Western Reserve University School of Medicine
-Departement of Neuroscience
-Cleveland, Ohio, USA
+- 📧 Contact: **Komlan Atitey**
+Senior Research Associate, Case Western Reserve University School of Medicine, Departement of Neuroscience, Cleveland, Ohio, USA
 📧 atiteykomlan@gmail.com
 
 ---
