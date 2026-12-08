@@ -2,9 +2,9 @@
 
 ### AI-Powered Biomedical Discovery Platform
 
-BioDisc is an end-to-end, multi-agent artificial intelligence platform that unifies biomedical knowledge discovery, hypothesis evaluation, evidence validation, biomarker prioritization, therapeutic candidate identification, and omics data analysis within a single evidence-driven framework.
+BioDisc is an end-to-end, multi-agent artificial intelligence platform, implemented in **Python**, that unifies biomedical knowledge discovery, hypothesis evaluation, evidence validation, biomarker prioritization, therapeutic candidate identification, and omics data analysis within a single evidence-driven framework.
 
-BioDisc enables researchers to move seamlessly from **scientific questions → hypotheses → mechanisms → evidence → validation**, while maintaining transparency, reproducibility, and literature traceability throughout the discovery process.
+BioDisc enables researchers to move seamlessly from **scientific questions → hypotheses → mechanisms → evidence → validation**, while maintaining **transparency, reproducibility, and literature traceability** throughout the discovery process.
 
 ---
 
